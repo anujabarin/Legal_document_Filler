@@ -85,15 +85,7 @@ Run the test suite:
 pytest
 ```
 
-## License
-
-[Add your license here]
-
-## Contributing
-
-[Add contribution guidelines if applicable]
-
 ## Contact
 
-[Add your contact information]
+fnuanuja25@gmail.com
 
